@@ -1,0 +1,10 @@
+{
+  "target_skill_name": "wechat-video-growth-ops",
+  "target_skill_dir": "..",
+  "evolution_dir": "./evolution",
+  "mode": "rules-first",
+  "allow_code_patches": false,
+  "require_repeated_signal": 2,
+  "promote_user_feedback_immediately": true,
+  "auto_queue_doc_patches": true
+}

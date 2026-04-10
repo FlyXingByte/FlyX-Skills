@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime/output
+reports/
+dist/
+*.log
+*.tmp
+tmp/
+temp/
+
+# Environments
+.venv/
+venv/
+node_modules/
+
+# Local git noise
+.git/
