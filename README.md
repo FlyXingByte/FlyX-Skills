@@ -1,13 +1,29 @@
 # FlyX-Skills
 
-Curated public release repository for FlyX skill packages and skill source folders.
+Public release repository for FlyX skill sources, packaged `.skill` artifacts, and helper tooling.
 
-## Structure
+## Repository layout
 
-- Each top-level skill folder contains the source of a publishable skill
-- `*.skill` files are packaged releases
-- Non-public artifacts, screenshots, backups, caches, and runtime reports are intentionally excluded
+- `skills/` → source folders for publishable skills
+- `packages/` → packaged `.skill` release artifacts
+- `tools/` → local helper launchers and utility scripts
 
-## Notes
+## Publishing rules used in this repo
 
-This repository is sanitized for public publishing. Runtime outputs, local test artifacts, and potentially sensitive material are not included.
+This repository intentionally excludes:
+
+- screenshots, samples, and backup folders
+- runtime outputs such as reports and caches
+- local test artifacts and machine-specific state
+- obvious sensitive material and non-public working files
+
+## Current included skills
+
+- anime-hype-edit-multiprompt-seendance-v5
+- seedance2-15s-hype-cg-anime
+- us-stock-report-agent
+- viral-ai-blogger-voiceover
+- wechat-video-growth-ops
+- wondera-song-prompts
+
+Additional packaged product-design skills are included as release artifacts under `packages/`.

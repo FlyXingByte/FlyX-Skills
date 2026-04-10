@@ -1,10 +1,6 @@
 ---
 name: viral-ai-blogger-voiceover
 description: Generate and iteratively optimize short-form spoken video copy for a real-person AI blogger or creator, especially when the user gives a rough idea and wants stronger fan attraction, higher completion rate, a sharp 3-second hook, slightly non-mainstream but still defensible viewpoints, multi-reviewer critique, optional Gemini fact-checking for freshness-sensitive claims, and Claude CLI final-polish optimization, with final delivery in 15s, 45s, or 90s formats. Use when the user wants optimized talking-head scripts, AI news commentary, AI workplace sharing, product opinion videos, personal-brand voiceovers, video descriptions, and hashtag sets including #非星科技 plus one most important audience-routing tag.
-metadata:
-  openclaw:
-    requires:
-      bins: [gemini, claude]
 ---
 
 # Viral AI Blogger Voiceover
